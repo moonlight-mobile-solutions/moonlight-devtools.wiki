@@ -1,5 +1,3 @@
-How to contribute to our repositories:
-
 Here’s a structured guide to contributing to our Flutter projects, focusing on unit testing, accessibility, commit conventions, code review, and SOLID principles:
 
 ---
